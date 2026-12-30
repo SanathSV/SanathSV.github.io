@@ -260,7 +260,7 @@
       <div>
         <p class="hero-meta">Computer Science, PES University, Bengaluru. Class of 2027.</p>
         <h1>Sigineni Venkata Sanath Reddy</h1>
-        <p class="hero-lede">I build AI systems that solve real workflow problems, from clinical diagnosis to team management, on serverless AWS backends, plus fast, readable data visualizations. Research internships at AVEVA and CCNCS, a paper published with Springer, awards at three hackathons, and Campes, a live food pre-ordering platform.</p>
+        <p class="hero-lede">I build AI systems that solve real workflow problems, from clinical diagnosis to failed deliveries, on AWS backends, plus fast, readable data visualizations. Research internships at AVEVA and CCNCS, a paper published with Springer, awards at three hackathons, and Campes, a live food pre-ordering platform.</p>
         <div class="actions">
           <a class="button button-solid" href="mailto:kalpanabandi1982@gmail.com">Email me</a>
           <a class="button button-line" href="https://github.com/SanathSV">GitHub</a>
@@ -269,7 +269,7 @@
       </div>
 
       <figure class="map" id="map" aria-label="Map of my work. Select an item to jump to it.">
-        <svg viewBox="0 0 480 440" role="group"></svg>
+        <svg viewBox="0 0 480 490" role="group"></svg>
         <figcaption class="legend">
           <span><svg viewBox="0 0 14 14"><rect x="2" y="2" width="10" height="10" fill="#1B2540"/></svg>Experience</span>
           <span><svg viewBox="0 0 14 14"><circle cx="7" cy="7" r="5" fill="#fff" stroke="#1B2540" stroke-width="2"/></svg>Project</span>
@@ -303,12 +303,13 @@
       <article class="row" id="ccncs">
         <div>
           <h3>CCNCS, PES University</h3>
+          <p class="when">Centre for Computer Networks and CyberSecurity</p>
           <p class="when">Research Intern<br>Jun – Aug 2025, Bengaluru</p>
         </div>
         <div class="body">
           <ul>
             <li>Architected and scaled CuraMate into a blockchain-integrated clinical AI platform that uses LLMs and RAG to secure diagnostic pathways.</li>
-            <li>Co-authored the resulting paper, published by Springer at SMARTCOM 2026.</li>
+            <li>Co-authored the resulting <a href="https://link.springer.com/chapter/10.1007/978-3-032-27705-3_12">paper, published by Springer</a> at SMARTCOM 2026.</li>
           </ul>
           <p class="stack">LLMs, RAG, vector databases, blockchain</p>
         </div>
@@ -321,6 +322,37 @@
       <div class="section-head">
         <h2>Projects</h2>
       </div>
+
+      <article class="row" id="ndr">
+        <div>
+          <h3><a class="project-link" href="https://github.com/SanathSV/dellivery-ndr-rescue">NDR Rescue Agent</a></h3>
+          <p class="when">Failed-delivery recovery<br>India AI Open, FDE Build</p>
+        </div>
+        <div class="body">
+          <p>When a cash-on-delivery order fails to arrive, someone has to reach the customer and arrange another attempt. Built for a logistics client, this AI agent does that itself, booking re-attempts in 5 languages.</p>
+          <ul>
+            <li>Scored 299/300 on gold conversations, at Rs. 0.008 per rescue.</li>
+            <li>Integrates with the client's TMS through a rate-limited, idempotent write queue, so no delivery is double-booked.</li>
+            <li>Masks personal data before anything reaches the LLM.</li>
+          </ul>
+          <p class="stack">FastAPI, PostgreSQL, WebSockets, AWS EC2, LLMs</p>
+        </div>
+      </article>
+
+      <article class="row" id="pact">
+        <div>
+          <h3>PACT</h3>
+          <p class="when">Agentic voice assistant</p>
+        </div>
+        <div class="body">
+          <p>An autonomous voice agent that makes the calls for you. PACT coordinates outbound calls, collects updates from each contact and delivers one consolidated report, in English, Telugu and Kannada.</p>
+          <ul>
+            <li>Concurrency-aware call orchestration with automated retries and callback scheduling.</li>
+            <li>Language preferences for each contact and privacy-aware data retention.</li>
+          </ul>
+          <p class="stack">FastAPI, Sarvam AI, Vobiz, SQLite</p>
+        </div>
+      </article>
 
       <article class="row" id="gitsight">
         <div>
@@ -373,7 +405,10 @@
         </div>
         <div class="body">
           <p>A pre-ordering platform for campus food vendors, on the web and mobile. Students order ahead instead of waiting in line. I was on the team that structured both the website and the mobile app, built with AI-assisted development.</p>
-          <p class="stack">Cloudflare for security, Firebase Authentication, Amazon S3 for storage, AWS SAM for infrastructure</p>
+          <ul>
+            <li>Engineered backend workflows for order pricing, pre-ordering, unique order tokens and UPI QR payments.</li>
+          </ul>
+          <p class="stack">Cloudflare for security, Firebase Authentication, Firestore for data, UPI payments, Amazon S3 for storage, AWS SAM for infrastructure</p>
         </div>
       </article>
 
@@ -417,11 +452,11 @@
       <div class="section-head">
         <h2>Research</h2>
       </div>
-      <!-- Add the paper title and a DOI link here once available -->
       <article class="paper-card" id="paper">
         <p class="venue">SMARTCOM 2026, Springer</p>
-        <h3>Co-authored paper on CuraMate</h3>
+        <h3><a class="project-link" href="https://link.springer.com/chapter/10.1007/978-3-032-27705-3_12">Co-authored paper on CuraMate</a></h3>
         <p>The paper presents CuraMate, a blockchain-integrated medical AI platform that uses large language models and retrieval-augmented generation to secure clinical diagnostic pathways. Written during my research internship at CCNCS, PES University.</p>
+        <p style="margin-top: 14px"><a href="https://link.springer.com/chapter/10.1007/978-3-032-27705-3_12">Read it on Springer</a></p>
       </article>
     </div>
   </section>
@@ -455,15 +490,17 @@
         <div class="section-head"><h2>Skills</h2></div>
         <dl class="skills">
           <dt>AI and machine learning</dt>
-          <dd>LLMs (Gemini), RAG, LLM fine-tuning, prompt engineering, FAISS, Bayesian inference, computer vision, audio analysis, PyTorch</dd>
+          <dd>LLMs (Gemini), RAG, LLM fine-tuning, prompt engineering, FAISS, Bayesian inference, computer vision, audio analysis, voice agents (Sarvam AI, Vobiz), PyTorch</dd>
           <dt>Languages</dt>
           <dd>Python, Java, SQL, TypeScript</dd>
           <dt>Frameworks and libraries</dt>
-          <dd>FastAPI, Flask, Angular, Highcharts, D3.js, MERN stack, Chrome extensions, Kafka, Pandas, NumPy, REST APIs</dd>
+          <dd>FastAPI, Flask, Angular, Highcharts, D3.js, MERN stack, Chrome extensions, Kafka, Pandas, NumPy, REST APIs, WebSockets</dd>
+          <dt>Databases</dt>
+          <dd>PostgreSQL, DynamoDB, Firestore, SQLite</dd>
           <dt>Cloud and infrastructure</dt>
-          <dd>AWS (Lambda, API Gateway, S3, DynamoDB, SQS, Cognito, SAM), Docker, Cloudflare, Firebase Authentication</dd>
+          <dd>AWS (Lambda, EC2, API Gateway, S3, DynamoDB, SQS, Cognito, SAM), Docker, Cloudflare, Firebase Authentication</dd>
           <dt>Tools</dt>
-          <dd>Git, Linux</dd>
+          <dd>Git, Linux/Ubuntu, VS Code</dd>
         </dl>
       </div>
     </div>
@@ -500,10 +537,13 @@
     { id: 'techtails',  label: 'Tech Tails',    sub: '3rd, Ingenious',     type: 'project', x: 250, y: 360, pos: 'b', award: true },
     { id: 'campes',     label: 'Campes',        sub: 'Live at campes.in',  type: 'project', x: 318, y: 312, pos: 'r' },
     { id: 'traffixblr', label: 'TraffixBLR',    sub: 'Top 8, CodeRed',     type: 'project', x: 405, y: 382, pos: 'b', award: true },
+    { id: 'ndr',        label: 'NDR Rescue Agent', sub: 'Delivery recovery', type: 'project', x: 165, y: 410, pos: 'l' },
+    { id: 'pact',       label: 'PACT',          sub: 'Voice assistant',    type: 'project', x: 290, y: 460, pos: 'r' },
   ];
   const edges = [
     ['ccncs', 'curamate'], ['ccncs', 'paper'], ['curamate', 'paper'], ['ccncs', 'aveva'],
     ['aveva', 'gitsight'], ['curamate', 'astra'], ['astra', 'campes'], ['curamate', 'heysoul'], ['heysoul', 'techtails'], ['techtails', 'traffixblr'], ['gitsight', 'campes'],
+    ['astra', 'ndr'], ['ndr', 'pact'],
   ];
 
   const NS = 'http://www.w3.org/2000/svg';
